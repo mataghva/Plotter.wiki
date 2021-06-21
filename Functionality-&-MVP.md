@@ -1,1 +1,1 @@
-Functionality and MVP
+Functionality & MVP
