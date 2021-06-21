@@ -1,1 +1,1 @@
-Background
+Visual explanation of a function and relation between input and output data always makes better understanding. This app enables the user to enter basic mathematical functions such as polynomials, trigonometric and logarithmic functions, and then the app will create data and show it in a graph form.
