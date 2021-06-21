@@ -1,1 +1,1 @@
-Functionality & MVP
+### 1. Entering Mathematical Functions
