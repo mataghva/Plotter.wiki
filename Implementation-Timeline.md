@@ -1,1 +1,4 @@
-Implementation Timeline
+- Studying and looking for the correct approach: 1 day
+- Building the frame and backbone: 2 days
+- Creating on-screen keyboard: 1 day
+- Creating graph and other controller buttons: 1 day
