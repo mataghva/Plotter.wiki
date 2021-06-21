@@ -1,4 +1,4 @@
-Welcome to the Plotter wiki!
+### Welcome to the Plotter wiki!
 [Plotter live page](https://plotter.herokuapp.com/)
 
 - [Background](https://github.com/mataghva/Plotter/wiki/Background)
