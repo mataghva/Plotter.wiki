@@ -1,5 +1,5 @@
 ### Welcome to the Plotter wiki!
-[Plotter live page](https://plotter.herokuapp.com/)
+[Plotter live page](https://plotter1.herokuapp.com/)
 
 - [Background](https://github.com/mataghva/Plotter/wiki/Background)
 - [Functionality & MVP](https://github.com/mataghva/Plotter/wiki/Functionality-&-MVP)
